@@ -1,0 +1,36 @@
+# Dependencies & Build Output
+node_modules/
+dist/
+
+# Local 3D Assets & Manifests (code-only repository)
+public/models/*.glb
+public/models/*.gltf
+public/models/*.bin
+public/models/manifest.json
+
+# Binary / Media Assets
+*.glb
+*.gltf
+*.bin
+*.fbx
+*.obj
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.wav
+*.mp3
+
+# Secrets, Environment & Local Tooling
+.env*
+.npmrc
+.gemini/
+.vscode/
+AGENTS.md
+*.log
+*.pem
+*.key
+*.bak
+backup/
+tmp/
