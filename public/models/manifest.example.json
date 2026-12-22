@@ -1,0 +1,15 @@
+{
+  "map": "map.glb",
+  "characters": "characters.glb",
+  "characterNodes": {
+    "DEFENDER_01": "defender_01",
+    "DEFENDER_02": "defender_02",
+    "DEFENDER_03": "defender_03",
+    "DEFENDER_04": "defender_04",
+    "ATTACKER_01": "attacker_01",
+    "ATTACKER_02": "attacker_02",
+    "ATTACKER_03": "attacker_03",
+    "ATTACKER_04": "attacker_04"
+  },
+  "weapons": []
+}
